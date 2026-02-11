@@ -1,4 +1,9 @@
+import type { Metadata } from "next";
 import { getTestimonials } from "@/lib/content";
+
+export const metadata: Metadata = {
+  title: "Aces in Action",
+};
 
 export default async function AcesInActionPage() {
   const testimonials = await getTestimonials();

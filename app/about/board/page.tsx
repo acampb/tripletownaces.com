@@ -1,4 +1,9 @@
+import type { Metadata } from "next";
 import { getBoard } from "@/lib/content";
+
+export const metadata: Metadata = {
+  title: "Board of Directors",
+};
 
 export default function BoardPage() {
   const members = getBoard();

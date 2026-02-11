@@ -1,4 +1,9 @@
+import type { Metadata } from "next";
 import { getMarkdownPage } from "@/lib/content";
+
+export const metadata: Metadata = {
+  title: "The High Ace",
+};
 
 export default async function HighAcePage() {
   const { content } = await getMarkdownPage("high-ace");

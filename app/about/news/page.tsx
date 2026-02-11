@@ -1,4 +1,9 @@
+import type { Metadata } from "next";
 import { getNews } from "@/lib/content";
+
+export const metadata: Metadata = {
+  title: "In the News",
+};
 
 export default function NewsPage() {
   const articles = getNews();

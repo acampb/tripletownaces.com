@@ -1,7 +1,12 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import { getTeams } from "@/lib/content";
 import TeamTabs from "@/components/TeamTabs";
 import type { Team } from "@/lib/types";
+
+export const metadata: Metadata = {
+  title: "2025 Teams",
+};
 
 const bracketConfig = [
   { label: "9U-12U", ageGroups: ["9U", "10U", "11U", "12U"] },

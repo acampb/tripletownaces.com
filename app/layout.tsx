@@ -16,8 +16,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Tripletown Aces",
-  description: "Have the Courage to Compete with Character",
+  title: {
+    default: "Tripletown Aces | Youth Baseball & Softball",
+    template: "%s | Tripletown Aces",
+  },
+  description: "Youth development baseball and softball program in Central Pennsylvania. Have the Courage to Compete with Character.",
+  openGraph: {
+    images: ["/logos/main-logo.png"],
+  },
 };
 
 export default function RootLayout({

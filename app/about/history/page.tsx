@@ -1,4 +1,9 @@
+import type { Metadata } from "next";
 import { getMarkdownPage } from "@/lib/content";
+
+export const metadata: Metadata = {
+  title: "Our History",
+};
 
 export default async function HistoryPage() {
   const { content } = await getMarkdownPage("history");
