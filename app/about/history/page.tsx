@@ -9,8 +9,8 @@ export default async function HistoryPage() {
   const { content } = await getMarkdownPage("history");
 
   return (
-    <section className="mx-auto max-w-3xl px-4 py-12">
-      <h1 className="mb-8 font-heading text-4xl font-bold uppercase tracking-tight">
+    <section className="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-16">
+      <h1 className="mb-8 font-heading text-3xl font-bold uppercase tracking-tight sm:text-4xl">
         Our History
       </h1>
       <div

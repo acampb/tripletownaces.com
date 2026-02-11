@@ -60,8 +60,8 @@ export default function Footer() {
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={link.label}
-                className="text-brand-gray-500 transition-colors hover:text-brand-red"
+                aria-label={`${link.label} (opens in new tab)`}
+                className="text-brand-gray-500 transition-colors duration-150 hover:text-brand-red focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
                 {link.icon}
               </a>

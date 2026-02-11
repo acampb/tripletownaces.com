@@ -25,7 +25,7 @@ export default function AboutLayout({
             <Link
               key={link.href}
               href={link.href}
-              className={`whitespace-nowrap font-heading text-sm font-semibold uppercase tracking-wide transition-colors ${
+              className={`whitespace-nowrap font-heading text-sm font-semibold uppercase tracking-wide transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-red ${
                 pathname === link.href
                   ? "border-b-2 border-brand-red text-brand-red"
                   : "text-brand-gray-500 hover:text-brand-black"

@@ -75,7 +75,8 @@ export default function Header() {
               >
                 <button
                   onClick={() => setAboutOpen((prev) => !prev)}
-                  className="flex items-center gap-1 transition-colors hover:text-brand-red"
+                  className="flex items-center gap-1 transition-colors duration-150 hover:text-brand-red focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                  aria-expanded={aboutOpen}
                 >
                   {link.label}
                   <svg
@@ -95,7 +96,7 @@ export default function Header() {
                         <Link
                           key={child.href}
                           href={child.href}
-                          className="block px-4 py-2 text-sm transition-colors hover:bg-white/10 hover:text-brand-red"
+                          className="block px-4 py-2 text-sm transition-colors duration-150 hover:bg-white/10 hover:text-brand-red focus-visible:bg-white/10 focus-visible:outline-none"
                         >
                           {child.label}
                         </Link>
@@ -108,7 +109,7 @@ export default function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="transition-colors hover:text-brand-red"
+                className="transition-colors duration-150 hover:text-brand-red focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
                 {link.label}
               </Link>
@@ -118,9 +119,10 @@ export default function Header() {
 
         {/* Mobile hamburger */}
         <button
-          className="md:hidden"
+          className="rounded p-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white md:hidden"
           onClick={() => setMobileOpen((prev) => !prev)}
-          aria-label="Toggle menu"
+          aria-label={mobileOpen ? "Close menu" : "Open menu"}
+          aria-expanded={mobileOpen}
         >
           <svg
             className="h-6 w-6"
@@ -146,7 +148,7 @@ export default function Header() {
               <div key={link.label} ref={mobileAboutRef}>
                 <button
                   onClick={() => setAboutOpen((prev) => !prev)}
-                  className="flex w-full items-center justify-between py-3 font-heading text-sm font-semibold uppercase tracking-wide transition-colors hover:text-brand-red"
+                  className="flex w-full items-center justify-between py-3 font-heading text-sm font-semibold uppercase tracking-wide transition-colors duration-150 hover:text-brand-red focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                 >
                   {link.label}
                   <svg
@@ -166,7 +168,7 @@ export default function Header() {
                         key={child.href}
                         href={child.href}
                         onClick={() => setMobileOpen(false)}
-                        className="block py-2 text-sm transition-colors hover:text-brand-red"
+                        className="block py-2 text-sm transition-colors duration-150 hover:text-brand-red focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                       >
                         {child.label}
                       </Link>
@@ -179,7 +181,7 @@ export default function Header() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className="block py-3 font-heading text-sm font-semibold uppercase tracking-wide transition-colors hover:text-brand-red"
+                className="block py-3 font-heading text-sm font-semibold uppercase tracking-wide transition-colors duration-150 hover:text-brand-red focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
                 {link.label}
               </Link>

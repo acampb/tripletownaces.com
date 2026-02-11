@@ -48,12 +48,12 @@ export default function TeamTabs({ brackets }: { brackets: BracketGroup[] }) {
   return (
     <div>
       {/* Age bracket tabs */}
-      <div className="flex gap-6 border-b border-brand-gray-200">
+      <div className="flex gap-6 overflow-x-auto border-b border-brand-gray-200">
         {brackets.map((bracket, i) => (
           <button
             key={bracket.label}
             onClick={() => selectBracket(i)}
-            className={`pb-3 font-heading text-lg font-bold uppercase tracking-wide transition-colors ${
+            className={`shrink-0 cursor-pointer whitespace-nowrap pb-3 font-heading text-lg font-bold uppercase tracking-wide transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-red ${
               i === activeBracketIndex
                 ? "border-b-3 border-brand-red text-brand-red"
                 : "text-brand-gray-500 hover:text-foreground"
@@ -70,7 +70,7 @@ export default function TeamTabs({ brackets }: { brackets: BracketGroup[] }) {
           <button
             key={team.id}
             onClick={() => selectTeam(team.id)}
-            className={`rounded-full px-4 py-1.5 text-sm font-semibold transition-colors ${
+            className={`cursor-pointer rounded-full px-4 py-1.5 text-sm font-semibold transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-red ${
               team.id === activeTeam?.id
                 ? "bg-brand-red text-white"
                 : "border border-brand-gray-200 text-brand-gray-500 hover:border-brand-red hover:text-brand-red"

@@ -23,8 +23,8 @@ export default async function TeamsPage() {
   }));
 
   return (
-    <section className="mx-auto max-w-7xl px-4 py-12">
-      <h1 className="mb-8 font-heading text-4xl font-bold uppercase">
+    <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+      <h1 className="mb-8 font-heading text-3xl font-bold uppercase sm:text-4xl">
         2025 Teams
       </h1>
       <Suspense fallback={<div className="text-brand-gray-500">Loading...</div>}>

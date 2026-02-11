@@ -9,8 +9,8 @@ export default function BoardPage() {
   const members = getBoard();
 
   return (
-    <section className="mx-auto max-w-5xl px-4 py-12">
-      <h1 className="mb-8 font-heading text-4xl font-bold uppercase tracking-tight">
+    <section className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
+      <h1 className="mb-8 font-heading text-3xl font-bold uppercase tracking-tight sm:text-4xl">
         Board of Directors
       </h1>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

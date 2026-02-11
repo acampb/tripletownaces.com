@@ -28,7 +28,7 @@ export default async function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="bg-brand-red px-4 py-20 text-center text-white">
+      <section className="bg-brand-red px-4 py-16 text-center text-white sm:py-20">
         <div className="mx-auto max-w-3xl">
           <Image
             src="/logos/bird-logo.png"
@@ -38,7 +38,7 @@ export default async function Home() {
             className="mx-auto"
             priority
           />
-          <h1 className="mt-6 font-heading text-5xl font-bold uppercase tracking-wide md:text-6xl">
+          <h1 className="mt-6 font-heading text-3xl font-bold uppercase tracking-wide sm:text-5xl md:text-6xl">
             Tripletown Aces
           </h1>
           <p className="mt-4 text-xl font-light md:text-2xl">
@@ -79,7 +79,7 @@ export default async function Home() {
             <Link
               key={link.href}
               href={link.href}
-              className="group rounded-lg border border-brand-gray-200 p-6 shadow-sm transition-shadow hover:shadow-md"
+              className="group rounded-lg border border-brand-gray-200 p-6 shadow-sm transition-shadow duration-150 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-red"
             >
               <h3 className="font-heading text-xl font-bold text-brand-black group-hover:text-brand-red">
                 {link.title}

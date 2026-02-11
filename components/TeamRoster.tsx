@@ -8,6 +8,7 @@ export default function TeamRoster({ players }: { players: Player[] }) {
   }
 
   return (
+    <div className="overflow-x-auto">
     <table className="w-full text-left text-sm">
       <thead>
         <tr className="border-b border-brand-gray-200 font-heading text-xs uppercase tracking-wide text-brand-gray-500">
@@ -29,5 +30,6 @@ export default function TeamRoster({ players }: { players: Player[] }) {
         ))}
       </tbody>
     </table>
+    </div>
   );
 }
