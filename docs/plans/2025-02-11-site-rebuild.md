@@ -4,9 +4,9 @@
 
 **Goal:** Rebuild tripletownaces.com as a static Next.js site hosted on Vercel, replacing the current Squarespace site with a modern, fast, maintainable site using JSON data and Markdown content.
 
-**Architecture:** Next.js 15 App Router with static generation. Content stored as JSON (structured data) and Markdown (prose). Tailwind CSS for styling. All pages statically generated at build time - no server-side rendering or API routes needed.
+**Architecture:** Next.js 16 App Router with static generation. Content stored as JSON (structured data) and Markdown (prose). Tailwind CSS v4 for styling (CSS-based config via `@theme inline`, no `tailwind.config.ts`). All pages statically generated at build time - no server-side rendering or API routes needed.
 
-**Tech Stack:** Next.js 15, TypeScript, Tailwind CSS v4, next/font (Barlow Condensed + Inter), gray-matter + remark for Markdown, Vercel hosting
+**Tech Stack:** Next.js 16, TypeScript, Tailwind CSS v4, next/font (Barlow Condensed + Inter), gray-matter + remark for Markdown, Vercel hosting
 
 ---
 
@@ -64,97 +64,25 @@ Logos:
 
 ---
 
-## Task 1: Project Scaffolding
+## Task 1: Project Scaffolding [COMPLETED]
 
-**Files:**
-- Create: `package.json`, `next.config.ts`, `tsconfig.json`, `tailwind.config.ts`, `postcss.config.js`
-- Create: `app/layout.tsx`, `app/page.tsx`, `app/globals.css`
+**Files created:**
+- `package.json`, `next.config.ts`, `tsconfig.json`, `postcss.config.mjs`, `eslint.config.mjs`
+- `app/layout.tsx`, `app/page.tsx`, `app/globals.css`
+- `public/logos/bird-logo.png`, `public/logos/a-logo.png`, `public/logos/main-logo.png`
 
-**Step 1: Initialize Next.js project**
+**What was done:**
+- Scaffolded Next.js 16.1.6 with TypeScript, Tailwind v4, ESLint, App Router via `bunx create-next-app@latest`
+- Installed additional deps: `gray-matter`, `remark`, `remark-html`
+- Configured fonts in `app/layout.tsx`: Barlow Condensed (600, 700) and Inter, applied as CSS variables on `<html>`
+- Configured brand theme in `app/globals.css` using Tailwind v4's `@theme inline` (no `tailwind.config.ts` needed):
+  - Colors: `brand-red`, `brand-black`, `brand-gray-100/200/500`
+  - Font families: `font-heading` (Barlow), `font-body` (Inter)
+- Moved logos to `public/logos/`
+- Verified dev server starts (Turbopack, ready in 325ms)
+- Git init + committed
 
-Run:
-```bash
-cd /Users/andrew/repos/tripletownaces.com
-bunx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir=false --import-alias="@/*"
-```
-
-Expected: Project scaffolded with App Router, Tailwind, TypeScript.
-
-**Step 2: Install additional dependencies**
-
-Run:
-```bash
-bun add gray-matter remark remark-html
-```
-
-**Step 3: Configure fonts in `app/layout.tsx`**
-
-Replace the default font setup with:
-
-```tsx
-import { Barlow_Condensed, Inter } from "next/font/google";
-
-const barlow = Barlow_Condensed({
-  subsets: ["latin"],
-  weight: ["600", "700"],
-  variable: "--font-barlow",
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-});
-```
-
-Apply both font variables to the `<html>` tag's className.
-
-**Step 4: Configure Tailwind theme colors**
-
-Update `tailwind.config.ts` to extend the theme with brand colors:
-
-```ts
-colors: {
-  brand: {
-    red: "#CC2229",    // verify against logo
-    black: "#111111",
-    gray: {
-      100: "#F5F5F5",
-      200: "#E5E5E5",
-      500: "#6B7280",
-    },
-  },
-}
-```
-
-Add the font families to the Tailwind config:
-```ts
-fontFamily: {
-  heading: ["var(--font-barlow)", "sans-serif"],
-  body: ["var(--font-inter)", "sans-serif"],
-}
-```
-
-**Step 5: Verify dev server starts**
-
-Run: `bun dev`
-Expected: App running on localhost:3000 with no errors.
-
-**Step 6: Move downloaded logos to public directory**
-
-```bash
-mkdir -p public/logos
-mv bird-logo.png public/logos/
-mv a-logo.png public/logos/
-mv main-logo.png public/logos/
-```
-
-**Step 7: Commit**
-
-```bash
-git init
-git add .
-git commit -m "feat: scaffold Next.js project with Tailwind, fonts, brand config"
-```
+**Implementation note:** Tailwind v4 uses CSS-based config instead of `tailwind.config.ts`. Brand tokens are defined in `app/globals.css` via `@theme inline`. Usage: `text-brand-red`, `bg-brand-gray-100`, `font-heading`, `font-body`, etc.
 
 ---
 
@@ -565,7 +493,7 @@ Optional shared layout at `app/about/layout.tsx` that adds a secondary nav bar l
 
 Run: `bun add @tailwindcss/typography`
 
-Add to Tailwind config plugins array.
+Add `@plugin "@tailwindcss/typography";` to `app/globals.css` (Tailwind v4 uses CSS-based plugin imports, not a config file).
 
 **Step 7: Verify all four about pages**
 
@@ -803,7 +731,7 @@ URL pattern: `https://tripletownaces.com/{id}` (e.g., `/10u-riley`, `/13u-ilgenf
 
 | Task | Description | Dependencies |
 |------|-------------|-------------|
-| 1 | Project scaffolding | None |
+| 1 | ~~Project scaffolding~~ DONE | None |
 | 2 | Content data files | Task 1 |
 | 3 | Content loading utilities | Task 2 |
 | 4 | Layout (Header + Footer) | Task 1 |

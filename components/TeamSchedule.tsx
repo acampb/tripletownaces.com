@@ -28,20 +28,34 @@ export default function TeamSchedule({ schedule }: { schedule: ScheduleEntry[] }
   }
 
   return (
-    <div className="space-y-3">
-      {schedule.map((entry) => (
-        <div key={`${entry.event}-${entry.startDate}`} className="flex items-start gap-4">
-          <span className="shrink-0 rounded bg-brand-red px-3 py-1 text-xs font-bold text-white">
-            {formatDateRange(entry.startDate, entry.endDate)}
-          </span>
-          <div>
-            <p className="font-semibold">{entry.event}</p>
-            {entry.location && (
-              <p className="text-sm text-brand-gray-500">{entry.location}</p>
-            )}
-          </div>
-        </div>
-      ))}
+    <div className="overflow-x-auto">
+      <table className="w-full text-left text-sm">
+        <thead>
+          <tr className="border-b border-brand-gray-200 font-heading text-xs uppercase tracking-wide text-brand-gray-500">
+            <th className="py-2 pr-4">Date</th>
+            <th className="py-2 pr-4">Tournament</th>
+            <th className="py-2">Location</th>
+          </tr>
+        </thead>
+        <tbody>
+          {schedule.map((entry, i) => (
+            <tr
+              key={`${entry.event}-${entry.startDate}`}
+              className={i % 2 === 0 ? "bg-brand-gray-100" : ""}
+            >
+              <td className="whitespace-nowrap py-2 pr-4 pl-2 font-heading font-semibold text-brand-red">
+                {formatDateRange(entry.startDate, entry.endDate)}
+              </td>
+              <td className="py-2 pr-4 font-semibold">
+                {entry.event}
+              </td>
+              <td className="py-2 text-brand-gray-500">
+                {entry.location || "—"}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
     </div>
   );
 }
