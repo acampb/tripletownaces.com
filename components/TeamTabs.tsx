@@ -10,7 +10,7 @@ export default function TeamTabs({ teams }: { teams: Team[] }) {
   const router = useRouter();
 
   const teamParam = searchParams.get("team");
-  const activeTeam = teams.find((t) => t.id === teamParam) ?? teams[0];
+  const activeTeam = teams.find((t) => t.id === teamParam) ?? null;
 
   function selectTeam(teamId: string) {
     router.push(`/teams?team=${teamId}`, { scroll: false });

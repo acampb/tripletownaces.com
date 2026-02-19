@@ -5,7 +5,7 @@ import TeamTabs from "@/components/TeamTabs";
 import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
-  title: "2025 Teams",
+  title: "2026 Teams",
 };
 
 export default async function TeamsPage() {
@@ -13,7 +13,7 @@ export default async function TeamsPage() {
 
   return (
     <>
-      <PageHero title="2025 Teams" />
+      <PageHero title="2026 Teams" />
 
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
         <Suspense fallback={<div className="text-brand-gray-500">Loading...</div>}>

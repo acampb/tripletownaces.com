@@ -1,45 +1,48 @@
 [
   {
-    "id": "9u-campbell",
-    "name": "9U Campbell",
-    "ageGroup": "9U",
+    "id": "10u-campbell",
+    "name": "10U Campbell",
+    "ageGroup": "10U",
     "coach": "Campbell",
     "players": [
       { "number": 2, "name": "Beckett Schuler" },
-      { "number": 7, "name": "Reese Dacheux" },
+      { "number": 3, "name": "Carter Pope" },
+      { "number": 4, "name": "Conner Nolan" },
       { "number": 8, "name": "Bentley Senft" },
-      { "number": 20, "name": "John Keener" },
+      { "number": 11, "name": "Carter Thompson" },
       { "number": 22, "name": "Gator Myers" },
       { "number": 23, "name": "Jonah De Los Santos" },
-      { "number": 24, "name": "Seth Finn" },
       { "number": 27, "name": "Finn Campbell" },
       { "number": 35, "name": "Kadin Henry" },
       { "number": 42, "name": "Rylan Hake" },
       { "number": 99, "name": "Justus Phillips" }
     ],
     "schedule": [
-      { "event": "In the Net Dome", "startDate": "2025-03-15", "endDate": "2025-03-15", "location": "Palmyra, PA" },
-      { "event": "FutureStars Spring Opener", "startDate": "2025-04-05", "endDate": "2025-04-06", "location": "Hershey, PA" },
-      { "event": "FutureStars May Massacre", "startDate": "2025-05-17", "endDate": "2025-05-18", "location": "Hershey, PA" },
-      { "event": "Armed Forces Slugfest", "startDate": "2025-05-31", "endDate": "2025-06-01", "location": "Frederick, MD" },
-      { "event": "FutureStars Father's Day Classic", "startDate": "2025-06-14", "endDate": "2025-06-15", "location": "Hershey, PA" },
-      { "event": "Ripken Experience 9u Stars and Stripes", "startDate": "2025-07-04", "endDate": "2025-07-06", "location": "Aberdeen, MD" },
-      { "event": "FutureStars Blue Mountain Battle", "startDate": "2025-07-26", "endDate": "2025-07-27", "location": "Hershey, PA" },
-      { "event": "FutureStars Happy Valley Showdown", "startDate": "2025-08-02", "endDate": "2025-08-03", "location": "State College, PA" },
-      { "event": "Diamond Premier Summer Sizzler", "startDate": "2025-08-09", "endDate": "2025-08-10", "location": "Newville, PA" },
-      { "event": "Essex Express Labor Day Shootout", "startDate": "2025-08-30", "endDate": "2025-08-31", "location": "Essex, MD" }
+      { "event": "In the Net Dome Winter Series", "startDate": "2026-03-21", "endDate": "2026-03-21", "location": "Palmyra, PA" },
+      { "event": "Big Show Spring Blast Off", "startDate": "2026-03-28", "endDate": "2026-03-29", "location": "Leesport, PA" },
+      { "event": "In the Net April Showdown", "startDate": "2026-04-11", "endDate": "2026-04-12", "location": "Palmyra, PA" },
+      { "event": "Warriors Tomahawk Classic", "startDate": "2026-05-02", "endDate": "2026-05-03", "location": "New Freedom, PA" },
+      { "event": "Future Stars May Massacre", "startDate": "2026-05-16", "endDate": "2026-05-17", "location": "Hershey, PA" },
+      { "event": "Future Stars Go Yard Classic", "startDate": "2026-06-06", "endDate": "2026-06-07", "location": "Hershey, PA" },
+      { "event": "Armed Forces Slugfest", "startDate": "2026-06-13", "endDate": "2026-06-14", "location": "Frederick, MD" },
+      { "event": "Upper Chesapeake Summer Classic", "startDate": "2026-06-27", "endDate": "2026-06-28", "location": "Bel Air, MD" },
+      { "event": "Ripken Chesapeake Knockout", "startDate": "2026-07-16", "endDate": "2026-07-19", "location": "Aberdeen, MD" },
+      { "event": "Diamond Premier Backwards K Classic", "startDate": "2026-07-25", "endDate": "2026-07-26", "location": "Newville, PA" },
+      { "event": "FutureStars Happy Valley Showdown", "startDate": "2026-08-01", "endDate": "2026-08-02", "location": "State College, PA" },
+      { "event": "Diamond Premier Summer Sizzler", "startDate": "2026-08-08", "endDate": "2026-08-09", "location": "Newville, PA" }
     ]
   },
   {
-    "id": "10u-riley",
-    "name": "10U Riley",
-    "ageGroup": "10U",
+    "id": "11u-riley",
+    "name": "11U Riley",
+    "ageGroup": "11U",
     "coach": "Riley",
     "players": [
       { "number": 2, "name": "Jason Flippen" },
       { "number": 4, "name": "Sylas Fitzgerald" },
       { "number": 5, "name": "Eli Freeman" },
       { "number": 8, "name": "Everett King" },
+      { "number": 9, "name": "Auden Witmer" },
       { "number": 11, "name": "Carson Rauhauser" },
       { "number": 13, "name": "Luke Riley" },
       { "number": 18, "name": "Austin Trimble" },
@@ -48,46 +51,28 @@
       { "number": 99, "name": "Nate Harmis" }
     ],
     "schedule": [
-      { "event": "In the Net Dome Tournament", "startDate": "2025-03-15", "endDate": "2025-03-15", "location": "Palmyra, PA" },
-      { "event": "Ripken Experience Grand Slam", "startDate": "2025-04-11", "endDate": "2025-04-13", "location": "Aberdeen, MD" },
-      { "event": "Keystone Fieldhouse Diamonds for Mom", "startDate": "2025-05-10", "endDate": "2025-05-11", "location": "Carlisle, PA" },
-      { "event": "717 Tourneys Swing for the Ring", "startDate": "2025-05-31", "endDate": "2025-06-01", "location": "Hanover, PA" },
-      { "event": "717 Tourneys Father's Day Classic", "startDate": "2025-06-14", "endDate": "2025-06-15", "location": "Hanover, PA" },
-      { "event": "FutureStars Battle at Chocolatetown", "startDate": "2025-06-28", "endDate": "2025-06-29", "location": "Hershey, PA" },
-      { "event": "Backwards K Classic", "startDate": "2025-07-19", "endDate": "2025-07-20", "location": "Carlisle, PA" },
-      { "event": "FutureStars Happy Valley Showdown", "startDate": "2025-08-02", "endDate": "2025-08-03", "location": "State College, PA" },
-      { "event": "FutureStars Appreciation Tournament", "startDate": "2025-08-23", "endDate": "2025-08-24", "location": "Hershey, PA" },
-      { "event": "Essex Express Labor Day Shootout", "startDate": "2025-08-30", "endDate": "2025-08-31", "location": "Essex, MD" }
     ]
   },
   {
-    "id": "11u-lacerda",
-    "name": "11U Lacerda",
-    "ageGroup": "11U",
-    "coach": "Lacerda",
-    "players": [],
-    "schedule": []
-  },
-  {
-    "id": "12u-yelton",
-    "name": "12U Yelton",
-    "ageGroup": "12U",
+    "id": "13u-yelton",
+    "name": "13U Yelton",
+    "ageGroup": "13U",
     "coach": "Yelton",
     "players": [],
     "schedule": []
   },
   {
-    "id": "13u-ilgenfritz",
-    "name": "13U Ilgenfritz",
-    "ageGroup": "13U",
+    "id": "14u-ilgenfritz",
+    "name": "14U Ilgenfritz",
+    "ageGroup": "14U",
     "coach": "Ilgenfritz",
     "players": [],
     "schedule": []
   },
   {
-    "id": "13u-vazquez",
-    "name": "13U Vazquez",
-    "ageGroup": "13U",
+    "id": "14u-vazquez",
+    "name": "14U Vazquez",
+    "ageGroup": "14U",
     "coach": "Vazquez",
     "players": [
       { "number": 2, "name": "Easton Leibensperger" },
@@ -103,47 +88,36 @@
       { "number": 33, "name": "Nick Schauer" }
     ],
     "schedule": [
-      { "event": "MSI Sports Turf Series", "startDate": "2025-03-28", "endDate": "2025-03-30", "location": "" },
-      { "event": "UCBF Spring Classic", "startDate": "2025-04-05", "endDate": "2025-04-06", "location": "" },
-      { "event": "Diamond Premier Broken Glass Bash", "startDate": "2025-04-26", "endDate": "2025-04-27", "location": "" },
-      { "event": "Shock the World", "startDate": "2025-05-03", "endDate": "2025-05-04", "location": "" },
-      { "event": "Discovery Baseball Spring World Series", "startDate": "2025-05-17", "endDate": "2025-05-18", "location": "" },
-      { "event": "Armed Forces Slugfest", "startDate": "2025-05-31", "endDate": "2025-06-01", "location": "" },
-      { "event": "Future Stars Father's Day Classic", "startDate": "2025-06-14", "endDate": "2025-06-15", "location": "" },
-      { "event": "UCBF Summer Classic", "startDate": "2025-06-21", "endDate": "2025-06-22", "location": "" },
-      { "event": "Hanover Diamond Sports Sandlot Series", "startDate": "2025-07-12", "endDate": "2025-07-13", "location": "" },
-      { "event": "Future Stars Happy Valley Showdown", "startDate": "2025-08-02", "endDate": "2025-08-03", "location": "" },
-      { "event": "Essex Express Labor Day Shootout", "startDate": "2025-08-30", "endDate": "2025-09-01", "location": "" }
     ]
   },
   {
-    "id": "14u-lawrence",
-    "name": "14U Lawrence",
-    "ageGroup": "14U",
+    "id": "15u-lawrence",
+    "name": "15U Lawrence",
+    "ageGroup": "15U",
     "coach": "Lawrence",
     "players": [],
     "schedule": []
   },
   {
-    "id": "14u-renoll",
-    "name": "14U Renoll",
-    "ageGroup": "14U",
+    "id": "15u-renoll",
+    "name": "15U Renoll",
+    "ageGroup": "15U",
     "coach": "Renoll",
     "players": [],
     "schedule": []
   },
   {
-    "id": "15u-snyder",
-    "name": "15U Snyder",
-    "ageGroup": "15U",
+    "id": "16u-snyder",
+    "name": "16U Snyder",
+    "ageGroup": "16U",
     "coach": "Snyder",
     "players": [],
     "schedule": []
   },
   {
-    "id": "15u-heist",
-    "name": "15U Heist",
-    "ageGroup": "15U",
+    "id": "16u-heist",
+    "name": "16U Heist",
+    "ageGroup": "16U",
     "coach": "Heist",
     "players": [
       { "number": null, "name": "Connor Heist" },
@@ -163,42 +137,26 @@
     "schedule": []
   },
   {
-    "id": "16u-meyer",
-    "name": "16U Meyer",
-    "ageGroup": "16U",
+    "id": "17u-meyer",
+    "name": "17U Meyer",
+    "ageGroup": "17U",
     "coach": "Meyer",
     "players": [],
     "schedule": []
   },
   {
-    "id": "17u-koons",
-    "name": "17U Koons",
-    "ageGroup": "17U",
+    "id": "18u-koons",
+    "name": "18U Koons",
+    "ageGroup": "18U",
     "coach": "Koons",
     "players": [],
     "schedule": []
   },
   {
-    "id": "17u-chronister",
-    "name": "17U Chronister",
-    "ageGroup": "17U",
-    "coach": "Chronister",
-    "players": [],
-    "schedule": []
-  },
-  {
-    "id": "17u-perzanowski",
-    "name": "17U Perzanowski",
-    "ageGroup": "17U",
-    "coach": "Perzanowski",
-    "players": [],
-    "schedule": []
-  },
-  {
-    "id": "18u-kipple",
-    "name": "18U Kipple",
+    "id": "18u-perzanowski",
+    "name": "18U Perzanowski",
     "ageGroup": "18U",
-    "coach": "Kipple",
+    "coach": "Perzanowski",
     "players": [],
     "schedule": []
   },
