@@ -124,22 +124,41 @@ export default function Home() {
       </section>
 
       {/* Quick Links */}
-      <section className="bg-brand-gray-100 px-4 py-12 sm:py-16">
+      <section className="bg-brand-cream px-4 py-12 sm:py-16">
         <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-3">
           {quickLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="group rounded-lg border border-brand-gray-200 border-t-4 border-t-brand-red bg-white p-6 shadow-sm transition-shadow duration-150 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-red"
+              className="group border border-brand-gray-200 bg-white p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-black/20 hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-red"
             >
-              <h3 className="font-heading text-xl font-bold text-brand-black group-hover:text-brand-red">
-                {link.title}
-              </h3>
+              <div className="flex items-center gap-3">
+                <span
+                  className="inline-block h-3 w-3 shrink-0 rotate-45 bg-brand-red"
+                  aria-hidden="true"
+                />
+                <h3 className="font-heading text-lg font-bold uppercase tracking-wide text-brand-black">
+                  {link.title}
+                </h3>
+              </div>
               <p className="mt-2 text-sm leading-relaxed text-brand-gray-500">
                 {link.description}
               </p>
-              <span className="mt-4 inline-block text-sm font-semibold text-brand-red transition-transform group-hover:translate-x-1">
-                Learn more &rarr;
+              <span className="mt-4 inline-flex items-center gap-1.5 font-heading text-xs font-semibold uppercase tracking-[0.15em] text-brand-gray-500 transition-colors group-hover:text-brand-black">
+                Explore
+                <svg
+                  className="h-3 w-3 transition-transform group-hover:translate-x-0.5"
+                  viewBox="0 0 12 12"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4.5 2.5L8.5 6L4.5 9.5"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="square"
+                  />
+                </svg>
               </span>
             </Link>
           ))}
